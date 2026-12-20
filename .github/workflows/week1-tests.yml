@@ -1,0 +1,25 @@
+name: Week 1 tests
+
+on:
+  push:
+    paths: ["week1/**", ".github/workflows/week1-tests.yml"]
+  pull_request:
+    paths: ["week1/**"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: week1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - name: Reference solutions
+        run: LAB_TARGET=solution pytest -q
+      - name: Your starter code (fails until the labs are solved)
+        run: pytest -q
+        continue-on-error: true

@@ -25,6 +25,8 @@ One project that grows every week: a **Support Copilot** that sorts tickets, ans
 
 **Full curriculum:** [Week 1](curriculum/week-1-reliable-llm-apps.md) · [Week 2](curriculum/week-2-rag-and-graphrag.md) · [Week 3](curriculum/week-3-agents-langgraph-mcp-a2a.md) · [Week 4](curriculum/week-4-security-cicd-aws-azure.md) · [Capstone](curriculum/capstone.md) · [Grading](curriculum/assessment.md) · [Interview support](curriculum/interview-support.md) · [Overview](curriculum/README.md)
 
+**Start coding:** [Week 1 labs](week1/README.md): five labs with starter code, tests and reference solutions.
+
 ## How it runs
 
 | | |
@@ -47,4 +49,4 @@ The program prepares you for interviews. It does not guarantee a job.
 
 ## Status
 
-Course materials are being added to this repository week by week. [Register](https://docs.google.com/forms/d/e/1FAIpQLSc12CdcWJCrOd4mCRDZX982q2YTvvRKudL-Rd4IkuZBkqvTzg/viewform) to hear when the next batch opens.
+Week 1 labs are live. Weeks 2 to 4 are being added week by week. [Register](https://docs.google.com/forms/d/e/1FAIpQLSc12CdcWJCrOd4mCRDZX982q2YTvvRKudL-Rd4IkuZBkqvTzg/viewform) to hear when the next batch opens.
