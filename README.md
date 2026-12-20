@@ -6,6 +6,10 @@
 
 Registration takes two minutes. You sign in with Google so we know your email is real, and we contact you with batch dates and fee details.
 
+## Watch the 60-second overview
+
+[![Watch the course overview](assets/course-overview-poster.jpg)](assets/course-overview.mp4)
+
 ## What you build
 
 One project that grows every week: a **Support Copilot** that sorts tickets, answers from a knowledge base with citations, resolves requests with tools under human approval, and ships to AWS and Azure through a GitHub Actions pipeline.
@@ -16,6 +20,8 @@ One project that grows every week: a **Support Copilot** that sorts tickets, ans
 | 2 | RAG and knowledge graphs | Answer from the knowledge base and cite its sources |
 | 3 | Agents: LangGraph, MCP, A2A | Resolve tickets with tools, wait for approval on refunds, hand off to a second agent |
 | 4 | Security, CI/CD, AWS, Azure | Pass security and eval gates and deploy to two clouds from one pipeline |
+
+**Full curriculum:** [Week 1](curriculum/week-1-reliable-llm-apps.md) · [Week 2](curriculum/week-2-rag-and-graphrag.md) · [Week 3](curriculum/week-3-agents-langgraph-mcp-a2a.md) · [Week 4](curriculum/week-4-security-cicd-aws-azure.md) · [Capstone](curriculum/capstone.md) · [Grading](curriculum/assessment.md) · [Interview support](curriculum/interview-support.md) · [Overview](curriculum/README.md)
 
 ## How it runs
 
