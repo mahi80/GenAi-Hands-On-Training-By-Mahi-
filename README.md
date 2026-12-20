@@ -8,7 +8,9 @@ Registration takes two minutes. You sign in with Google so we know your email is
 
 ## Watch the 60-second overview
 
-[![Watch the course overview](assets/course-overview-poster.jpg)](assets/course-overview.mp4)
+https://github.com/user-attachments/assets/2424c56c-5a3f-4588-b166-4711fa93f0bb
+
+Video not playing? [Download it here](assets/course-overview.mp4).
 
 ## What you build
 
